@@ -1,0 +1,43 @@
+{
+  "name": "computegpu",
+  "version": "1.0.0",
+  "description": "Rent cloud GPUs from your terminal. Deploy in 30 seconds.",
+  "bin": {
+    "computegpu": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "dist/"
+  ],
+  "scripts": {
+    "build": "node scripts/build.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "gpu",
+    "cloud",
+    "compute",
+    "ai",
+    "ml",
+    "ollama",
+    "inference",
+    "cli",
+    "agent"
+  ],
+  "author": "Joe Wee <joe@tyga.cloud>",
+  "license": "SEE LICENSE",
+  "homepage": "https://computegpu.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jyswee/computegpu-cli"
+  },
+  "bugs": {
+    "url": "https://github.com/jyswee/computegpu-cli/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "javascript-obfuscator": "^5.4.3"
+  }
+}

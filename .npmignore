@@ -1,0 +1,11 @@
+src/
+scripts/
+.computegpu/
+.claude/
+.git/
+.gitignore
+node_modules/
+test/
+tests/
+*.test.js
+docs/
